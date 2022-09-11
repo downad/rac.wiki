@@ -7,16 +7,18 @@ diese Attribute:
 {"owner","region_name","claimable","zone","protected","guests","pvp","mvp","effect",version }
 Attribut|Variablen-Typ| Eigenschaft
 -----|------|-------
-* owner|	ein String | wer besitzt diese Region
-* region_name   ein String
-* claimable	ein Boolean
-		--	zone								as string, allowed_zones = { "none", "outback", "city", "plot", "owned"  },
-		--	protected						as boolean
-		--	guests							as string, comma separated Player_names
-		--	pvp									as boolean
-		--	mvp									as boolean
-		--		effect							as string, allowed_effects = {"none", "hot", "dot", "bot", "choke", "holy", "evil"},
-		--   version							as string
+owner|	ein String | wer besitzt diese Region
+region_name |  ein String|
+claimable| ein Boolean|
+zone| ein String |						as string, allowed_zones = { "none", "outback", "city", "plot", "owned"  },
+protected| ein Boolean|
+guests	| ein String|						as string, comma separated Player_names
+pvp	| ein Boolean|								as boolean
+mvp	|ein Boolean|								as boolean
+effect	| ein String |						as string, allowed_effects = {"none", "hot", "dot", "bot", "choke", "holy", "evil"},
+ version|
+
+						as string
 		claimable = false, -- true wenn der Player das Gebiet claimen darf
 		zone = "none",  
 		allowed_zones = { "none","outback", "city", "plot", "owned"  },
